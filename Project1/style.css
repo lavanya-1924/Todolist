@@ -1,0 +1,34 @@
+/* style.css */
+* { box-sizing: border-box; }
+#myUL { list-style: none; padding: 0; }
+#myUL li { 
+    padding: 12px; 
+    background: #f8f9fa; 
+    margin-bottom: 5px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: 0.2s; 
+}
+#myUL li:hover { background: #e9ecef; }
+#myUL li.checked { 
+    background: #6c757d; 
+    color: white; 
+    text-decoration: line-through; 
+}
+#myUL li.checked::before {
+    content: '✓'; 
+    position: absolute; 
+    left: 10px; 
+}
+.close {
+    float: right; 
+    background: #dc3545; 
+    color: white; 
+    border: none; 
+    border-radius: 50%; 
+    padding: 5px 10px; 
+    margin-left: 10px;
+}
+.close:hover {
+     background: #c82333; 
+    }
